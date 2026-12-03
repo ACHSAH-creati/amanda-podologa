@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "id": "frontend-language",
+      "category": "general",
+      "question": "Qual linguagem prefere para o site?",
+      "header": "Linguagem",
+      "answer": "JavaScript",
+      "status": "confirmed",
+      "rationale": "A base existente é apenas um index.html vazio e não determina uma linguagem de implementação.",
+      "options": [
+        {
+          "label": "JavaScript",
+          "description": "Opção direta para um site institucional."
+        },
+        {
+          "label": "TypeScript",
+          "description": "Adiciona verificação de tipos ao desenvolvimento."
+        }
+      ],
+      "recommendedChoice": "JavaScript",
+      "multiSelect": false,
+      "allowFreeformInput": false,
+      "serviceId": "frontend"
+    },
+    {
+      "id": "frontend-framework",
+      "category": "general",
+      "question": "Qual abordagem de interface prefere?",
+      "header": "Framework",
+      "answer": "HTML, CSS e JavaScript",
+      "status": "confirmed",
+      "rationale": "Não há framework indicado no workspace nem no pedido.",
+      "options": [
+        {
+          "label": "HTML, CSS e JavaScript",
+          "description": "Site institucional leve, sem framework de interface."
+        },
+        {
+          "label": "React",
+          "description": "Biblioteca para criar interfaces componentizadas."
+        },
+        {
+          "label": "Vue",
+          "description": "Framework progressivo para interfaces."
+        },
+        {
+          "label": "Outro",
+          "description": "Informe a tecnologia desejada."
+        }
+      ],
+      "recommendedChoice": "HTML, CSS e JavaScript",
+      "multiSelect": false,
+      "allowFreeformInput": true,
+      "serviceId": "frontend"
+    },
+    {
+      "id": "frontend-features",
+      "category": "general",
+      "question": "Além das páginas, identidade visual e vídeo descritos, quais dados devem aparecer? Se possível, informe os serviços e pacotes com nomes/preços, bio e credenciais profissionais, telefone/WhatsApp, endereço, horários, redes sociais e se deseja formulário ou agendamento online.",
+      "header": "Conteúdo e funcionalidades",
+      "answer": "funciona de segunda a sexta das 7 até as 19 da noite, coloca a pagina inicial do instragram e do tiktok e do facebook, em forma de contato encaminha até o whatssap mas não coloca numero de telefone, e coloca agendamento online tbm\n",
+      "status": "confirmed",
+      "rationale": "Esses dados são necessários para preencher o conteúdo institucional e definir como os visitantes entram em contato.",
+      "recommendedChoice": "",
+      "multiSelect": false,
+      "serviceId": "frontend"
+    },
+    {
+      "id": "dataStores",
+      "category": "general",
+      "question": "Quais tipos de armazenamento o site precisa?",
+      "header": "Armazenamento",
+      "answer": [
+        "Blob Storage"
+      ],
+      "status": "confirmed",
+      "rationale": "O site precisa servir mídia visual; o workspace já contém vídeos e imagens para o site.",
+      "options": [
+        {
+          "label": "No datastore required",
+          "description": "O site não precisa de armazenamento gerenciado.",
+          "exclusive": true
+        },
+        {
+          "label": "Blob Storage",
+          "description": "Armazenar ou servir imagens, vídeos e outros arquivos."
+        },
+        {
+          "label": "Azure SQL",
+          "description": "Dados relacionais."
+        },
+        {
+          "label": "PostgreSQL",
+          "description": "Dados relacionais em PostgreSQL."
+        },
+        {
+          "label": "Cosmos DB",
+          "description": "Dados NoSQL."
+        }
+      ],
+      "recommendedChoice": [
+        "Blob Storage"
+      ],
+      "multiSelect": true,
+      "allowFreeformInput": false
+    },
+    {
+      "id": "auth",
+      "category": "general",
+      "question": "Os visitantes precisam entrar em uma conta para usar funcionalidades do site?",
+      "header": "Acesso de usuários",
+      "answer": "No",
+      "status": "confirmed",
+      "rationale": "O pedido descreve um site institucional público, sem funcionalidades de conta ou API.",
+      "options": [
+        {
+          "label": "Yes",
+          "description": "Visitantes terão funcionalidades que exigem autenticação."
+        },
+        {
+          "label": "No",
+          "description": "Site público sem funcionalidades de conta."
+        }
+      ],
+      "recommendedChoice": "No",
+      "multiSelect": false,
+      "allowFreeformInput": false
+    }
+  ],
+  "executionMode": "guided"
+}
